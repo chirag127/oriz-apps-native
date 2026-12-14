@@ -3,7 +3,7 @@
   "productName": "Oriz",
   "mainBinaryName": "oriz",
   "version": "0.1.0",
-  "identifier": "in.oriz.native",
+  "identifier": "in.oriz.desktop",
   "build": { "frontendDist": "../dist" },
   "app": {
     "windows": [
