@@ -1,0 +1,24 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Oriz",
+  "mainBinaryName": "oriz",
+  "version": "0.1.0",
+  "identifier": "in.oriz.native",
+  "build": { "frontendDist": "../dist" },
+  "app": {
+    "windows": [
+      { "label": "main", "title": "Oriz", "url": "https://oriz.in/", "width": 1280, "height": 800, "minWidth": 480, "minHeight": 600 }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "category": "Productivity",
+    "shortDescription": "Oriz free tools, installed.",
+    "copyright": "Copyright (c) 2026 Chirag Singhal",
+    "license": "MIT",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
+    "windows": { "nsis": { "installMode": "currentUser" } }
+  }
+}

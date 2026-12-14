@@ -1,0 +1,7 @@
+{
+  "name": "oriz-apps-native-windows",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": { "build": "tauri build --bundles nsis", "dev": "tauri dev" },
+  "devDependencies": { "@tauri-apps/cli": "^2.0.0" }
+}

@@ -1,0 +1,12 @@
+node_modules/
+target/
+android/android/
+android/package-lock.json
+windows/package-lock.json
+windows/src-tauri/gen/
+*.keystore
+*.jks
+keystore.properties
+*.apk
+*.exe
+.env

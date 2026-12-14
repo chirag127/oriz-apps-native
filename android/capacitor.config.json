@@ -1,0 +1,6 @@
+{
+  "appId": "in.oriz.native",
+  "appName": "Oriz",
+  "webDir": "www",
+  "server": { "url": "https://oriz.in/", "cleartext": false, "allowNavigation": ["oriz.in", "*.oriz.in"] }
+}
