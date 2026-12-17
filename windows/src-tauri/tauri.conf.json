@@ -17,7 +17,7 @@
     "category": "Productivity",
     "shortDescription": "Oriz free tools, installed.",
     "copyright": "Copyright (c) 2026 Chirag Singhal",
-    "license": "MIT",
+    "license": "AGPL-3.0-or-later",
     "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
     "windows": { "nsis": { "installMode": "currentUser" } }
   }
