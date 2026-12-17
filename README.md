@@ -12,4 +12,4 @@ Local Android build needs JDK 17 and the Android SDK: `cd android && npm install
 
 Keystores are never committed. The release keystore lives outside git and is stored as the CI secrets ORIZ_KEYSTORE_BASE64, ORIZ_KEYSTORE_PASSWORD, ORIZ_KEY_PASSWORD and ORIZ_KEY_ALIAS.
 
-License: MIT
+License: AGPL-3.0-or-later

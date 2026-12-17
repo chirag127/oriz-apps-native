@@ -2,7 +2,7 @@
 okf_version: "0.3"
 title: Oriz native apps knowledge
 description: How the Android and Windows wrappers of oriz.in are built.
-license: "MIT"
+license: "AGPL-3.0-or-later"
 ---
 
 # Oriz native apps knowledge
