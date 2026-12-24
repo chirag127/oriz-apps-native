@@ -3,7 +3,7 @@ name = "oriz-native"
 version = "0.1.0"
 description = "Oriz Windows app (wraps https://oriz.in)"
 authors = ["Chirag Singhal"]
-license = "AGPL-3.0-or-later"
+license = "MIT"
 edition = "2021"
 rust-version = "1.77"
 
